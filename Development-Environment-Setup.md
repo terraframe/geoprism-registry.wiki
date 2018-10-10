@@ -10,3 +10,4 @@
 4. Make sure database.port is correct in georegistry-server/src/main/resources/runwaysdk/server.properties
 5. Run the patch clean launch in geoprism-geo-registry/launches
 6. Run the cargo-run-debug launch
+7. You should have a server available at https://localhost:8443/georegistry
