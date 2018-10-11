@@ -5,10 +5,9 @@
 
 # Instructions
 1. Pull the geoprism-geo-registry project as well as the Geoprism projects. Make sure they're siblings on the filesystem. Make sure you are using the geoprism [runway-v2] branch and the geoprism-geo-registry [master] branch.
-2. Add your IP to the firewall to access Terraframe's Nexus server **(TODO: shouldn't be required)**
-3. Maven eclipse plugins?
-4. Put your postgres root credentials into georegistry-server/pom.xml
-5. Make sure database.port is correct in georegistry-server/src/main/resources/runwaysdk/server.properties
-6. Run the patch clean launch in geoprism-geo-registry/launches
-7. Run the cargo-run-debug launch
-8. You should have a server available at https://localhost:8443/georegistry
+2. Maven eclipse plugins?
+3. Put your postgres root credentials into georegistry-server/pom.xml
+4. Make sure database.port is correct in georegistry-server/src/main/resources/runwaysdk/server.properties
+5. Run the patch clean launch in geoprism-geo-registry/launches
+6. Run the cargo-run-debug launch
+7. You should have a server available at https://localhost:8443/georegistry
