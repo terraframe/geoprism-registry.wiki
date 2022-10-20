@@ -1,3 +1,3 @@
-Welcome to the geoprism-geo-registry wiki!
+Welcome to the developer documentation for contributing to the Geoprism Registry codebase!
 
-TODO: Link to docs
+Looking for the [User Doucmentation](https://terraframe-inc.gitbook.io/geoprism-registry-documentation/)?
