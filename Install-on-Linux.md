@@ -52,6 +52,7 @@ For a tested version of Eclipse Photon download from here: https://www.eclipse.o
 ### Create And Configure The Database
 1. Create a new database called ‘geoprism’ using template-postgis as a template to ensure PostGIS is included.
 2. If you don’t have a template-postgis database you can enable postgis by running the SQL command:
+
 `CREATE EXTENSION postgis;`
 
 ## Install Java
