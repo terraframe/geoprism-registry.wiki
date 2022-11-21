@@ -4,6 +4,11 @@
 * PostGIS 2.0 or greater
 * Orient DB 
 
+## Development Environment Recommendations
+* Eclipse IDE for Java EE developers. You may not be able to use the latest version of Eclipse because there may not be AspectJ support yet. Check the [Eclipse AJDT website](https://www.eclipse.org/ajdt/) first to find out what version of Eclipse you want to download.
+* AspectJ Development Tools Eclipse plugin (Must be the correct version for your Eclipse. For example with Eclipse Neon, use version 2.2.4).
+* These should come standard with Eclipse: Maven, m2e
+
 ## Download Eclipse
 Be sure to download a version of Eclipse that is compatible with AJDT and specifies it’s for Jave EE developers.
 
