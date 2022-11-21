@@ -7,7 +7,7 @@ For a tested version of Eclipse Photon download from here: https://www.eclipse.o
 
 ## Configure Eclipse
 ### Install EGit
-1. Install EGit if it is not already installed. EGit should be included with Eclipse Luna.
+1. Install EGit if it is not already installed. EGit should be included with Eclipse.
 
 ### Install m2e
 1. Install Maven Integration for Eclipse - m2e (aka m2eclipse) if it is not already installed. m2e should be included with Eclipse Luna.
