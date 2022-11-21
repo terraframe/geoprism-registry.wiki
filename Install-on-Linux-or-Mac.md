@@ -1,3 +1,9 @@
+## General Software Requirements
+* Java [Open JDK](https://openjdk.org/) 1.8
+* PostgreSQL 9.0 or greater
+* PostGIS 2.0 or greater
+* Orient DB 
+
 ## Download Eclipse
 Be sure to download a version of Eclipse that is compatible with AJDT and specifies it’s for Jave EE developers.
 
