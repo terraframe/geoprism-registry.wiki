@@ -9,7 +9,7 @@ Geoprism Registy is an integrated platform for data management and visualization
 By utilizing an ontological approach to software development Geoprism Registy enables the utilization of almost any data set even if no geometries exist for data points. This is one of the great strengths of GeoPrism Registry as it allows for analyzing and visualizing data in a geographic context even when geometry information is lacking. Additionally, ontologies and geo-ontologies allow for navigating relationship hierarchies (including spatial) where such relationships would typically be computationally derived from geometric relationships or manually assigned by an individual.
 
 ## General Software Requirements
-Java [Open JDK](https://openjdk.org/) 1.8 or greater
+Java [Open JDK](https://openjdk.org/) 1.8
 PostgreSQL 9.0 or greater
 PostGIS 2.0 or greater
 Orient DB 
