@@ -83,5 +83,4 @@ Install Maven with the following terminal command:
 * Name: configuration.dir
 * Value: ${workspace_loc:/geoprism-platform}/Customer_projects/
 
-## Install Ansible (optional)
-1. Follow the Ansible instructions: [here](http://docs.ansible.com/ansible/intro_installation.html)
+
