@@ -2,8 +2,8 @@
 This wiki serves as the central source of project documentation, including technical guidance, architecture, governance, project history, help resources, and information for users, administrators, and contributors.
 
 ## Affiliations and Relevant References
-* Geoprism Registry is the first implementation of <a href="https://github.com/terraframe/common-geo-registry-specification" target="_blank">the Common Geo-Registry (CGR) specification </a>.
-* Geoprism Registry is 
+* GeoPrism Registry is the first implementation of <a href="https://github.com/terraframe/common-geo-registry-specification" target="_blank">the Common Geo-Registry (CGR) specification </a>.
+* GeoPrism Registry is a [recognized digital public good](https://www.digitalpublicgoods.net/r/geoprism-registry) by the Digital Public Goods Alliance.
 
 ## Organizations Involved
 There are numerous organizations involved with designing, building, and testing the Geoprism Registry. The primary contributors are:
