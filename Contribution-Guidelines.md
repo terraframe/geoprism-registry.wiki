@@ -3,4 +3,4 @@ See [contributing tickets](https://github.com/terraframe/geoprism-registry/wiki/
 
 See [contributing code](https://github.com/terraframe/geoprism-registry/wiki/Contributing-Code) for information about how to contribute source code.
 
-See the [code of conduct](https://github.com/terraframe/geoprism-registry/tree/master?tab=coc-ov-file) for information regarding what's expected of contributing individuals.
+See [code of conduct](https://github.com/terraframe/geoprism-registry/tree/master?tab=coc-ov-file) for information regarding what's expected of contributing individuals.
