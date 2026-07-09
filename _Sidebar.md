@@ -1,4 +1,5 @@
 * [Home](https://github.com/terraframe/geoprism-registry/wiki)  
 * [Governance](https://github.com/terraframe/geoprism-registry/wiki/Governance)
 * [Contributing](https://github.com/terraframe/geoprism-registry/wiki/Contribution-Guidelines)
+  * [Contributing Code](https://github.com/terraframe/geoprism-registry/wiki/Contributing-Code)
 * [Installation](https://github.com/terraframe/geoprism-registry/wiki/Install-on-Linux-or-Mac)
