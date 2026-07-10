@@ -12,3 +12,4 @@ There are numerous organizations involved with designing, building, and testing 
 * <a href="http://terraframe.com/" target="_blank">TerraFrame</a>
 * <a href="https://clintonhealthaccess.org/" target="_blank">Clinton Health Access Initiative (CHAI)</a>
 * <a href="http://dsme.community/" target="_blank">Digital Solutions For Malaria Elimination (DSME)</a>
+* [US Army Corps of Engineers (USACE)](https://www.usace.army.mil/)
