@@ -1,5 +1,6 @@
 * [Home](https://github.com/terraframe/geoprism-registry/wiki)  
-* [Governance](https://github.com/terraframe/geoprism-registry/wiki/Governance)
+* [Project Governance](https://github.com/terraframe/geoprism-registry/wiki/Governance)
+* [Operational Governance](https://github.com/terraframe/geoprism-registry/wiki/Operational-Governance)
 * [Contributing](https://github.com/terraframe/geoprism-registry/wiki/Contribution-Guidelines)
   * [Contributing Tickets](https://github.com/terraframe/geoprism-registry/wiki/Contributing-Tickets)
   * [Contributing Code](https://github.com/terraframe/geoprism-registry/wiki/Contributing-Code)
